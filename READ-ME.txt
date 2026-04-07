@@ -1,0 +1,20 @@
+<<<<<<< HEAD
+  =>  Template Name    : Apex - Home Repair Website Template
+
+  =>  Template Link    : https://htmlcodex.com/home-repair-website-template
+
+  =>  Template License : https://htmlcodex.com/license (or read the LICENSE.txt file)
+
+  =>  Template Author  : HTML Codex
+
+=======
+  =>  Template Name    : Apex - Home Repair Website Template
+
+  =>  Template Link    : https://htmlcodex.com/home-repair-website-template
+
+  =>  Template License : https://htmlcodex.com/license (or read the LICENSE.txt file)
+
+  =>  Template Author  : HTML Codex
+
+>>>>>>> b7e3d2b3289925a5ddd312d2d190d0e016ef6c30
+  =>  Author Website   : https://htmlcodex.com
